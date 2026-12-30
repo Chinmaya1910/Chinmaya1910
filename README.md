@@ -1,9 +1,9 @@
 <a href="https://chinmaya1910.github.io/Portfolio/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="images/scoreboard-phone-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="images/scoreboard-still.webp">
-    <source media="(max-width: 600px)" srcset="images/scoreboard-phone.webp">
-    <img src="images/scoreboard.webp" width="100%" alt="The scoreboard on my website flips through four projects: QueryBlocks, ONDC seller integration, a fluid simulation tool and smart mariculture.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://github.com/Chinmaya1910/Chinmaya1910/raw/main/images/scoreboard-phone-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/Chinmaya1910/Chinmaya1910/raw/main/images/scoreboard-still.webp">
+    <source media="(max-width: 600px)" srcset="https://github.com/Chinmaya1910/Chinmaya1910/raw/main/images/scoreboard-phone.webp">
+    <img src="https://github.com/Chinmaya1910/Chinmaya1910/raw/main/images/scoreboard.webp" width="100%" alt="The scoreboard on my website flips through four projects: QueryBlocks, ONDC seller integration, a fluid simulation tool and smart mariculture.">
   </picture>
 </a>
 
